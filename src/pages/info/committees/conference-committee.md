@@ -143,5 +143,10 @@ active_nav: "Organization & History"
 | Giorgio Scorzelli                         | _University of Utah_                                         |
 | Aashish Panta                             | _University of Utah_                                         |
 |                                           |                                                              |
+| **Bio+MedVis Challenge Chairs**           |                                                              |
+| Katarina Furmanova                        | _Masaryk University_                                         |
+| Daniel Haehn                              | _University of Massachusetts Boston_                         |
+| Robert Krueger                            | _New York University_                                        |
+|                                           |                                                              |
 | **IEEE**                                  |
 | Kathy Park                                | _IEEE Computer Society_                                      |
